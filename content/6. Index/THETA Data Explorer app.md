@@ -55,7 +55,8 @@ It should be possible to:
 
 - ✅ Public Streamlit app deployed
 - ✅ Reproducible GitHub → Streamlit deployment 
-- ==🔄 Work in progress on dataset-specific views==
+- [[Theta core analysis plan]]
+- 
 .....
 
 ---

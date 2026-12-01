@@ -55,7 +55,7 @@ Reference:
 
 Sir / Madam,
 
-We write as public-health, medical, conservation and One Health organisations and researchers working in India. Our signatories include ........ We submit these comments in the public interest, and in response to the NMC public notice.
+We submit these comments in the public interest, and in response to the NMC public notice.
 
 We acknowledge the intent of the draft. Classifying procedures as non-recovery, mild, moderate or severe according to pain and distress, rather than by the size of the animal, is a sound principle. So is the explicit adoption of Replacement, Reduction and Refinement. We support these elements and ask that they be retained.
 
@@ -102,17 +102,17 @@ Laboratories concentrate animals, people and aerosol-generating procedures in on
 
 ### 2.1 The animals most easily sourced are recognised reservoirs
 
-- **Bats**: Nipah virus RNA has been found in Indian *Pteropus medius*, *Rousettus* and *Pipistrellus* bats ([Mohandas et al., 2024](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2024.1493428/epub)). The May 2018 Kerala outbreak had 23 confirmed cases and 21 deaths, and 19.2% of bats sampled tested positive ([Chatterjee, 2018, PMC6231092](https://pmc.ncbi.nlm.nih.gov/articles/PMC6231092)). 
+- **Bats**: Nipah virus RNA has been found in Indian *Pteropus medius*, *Rousettus* and *Pipistrellus* bats ([Mohandas et al., 2024](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2024.1493428/). The May 2018 Kerala outbreak had 23 confirmed cases and 21 deaths, and 19.2% of bats sampled tested positive ([Chatterjee, 2018, PMC6231092](https://pmc.ncbi.nlm.nih.gov/articles/PMC6231092)). 
 - **Primates, small mammals and ticks:** KFD transmission involves several tick species and hosts including wild rodents, shrews, monkeys and birds. Human spillover risk is highest in agro-forestry mosaics where moist evergreen forest has been converted ([Purse et al., 2023](https://hal.inrae.fr/hal-04188168)). 
-- **Free-ranging dogs:** India's free-ranging dogs attack at least 80 wildlife species, 31 of them threatened, and nearly half of reported incidents occur in and around protected areas ([Home, Bhatnagar and Vanak, 2018](https://archived.atree.org/node/1952)). Dogs are therefore a bridge between wildlife, livestock and people, and the principal source of human rabies. Rule 5(3) would allow stray and feral dogs to be used under exemption during "serious threats" to human or animal health.
+- **Free-ranging dogs:** India's free-ranging dogs attack at least 80 wildlife species, 31 of them threatened, and nearly half of reported incidents occur in and around protected areas ([Home, Bhatnagar and Vanak, 2018](https://zslpublications.onlinelibrary.wiley.com/doi/abs/10.1111/acv.12389)). Dogs are therefore a bridge between wildlife, livestock and people, and the principal source of human rabies. Rule 5(3) would allow stray and feral dogs to be used under exemption during "serious threats" to human or animal health.
 
 ### 2.3 Spillover is a social and ecological process
 
-Our research on KFD, co-produced with affected communities, district health officials and forest departments in the Western Ghats, shows that exposure follows livelihoods, land use and access to care ([Purse et al., 2020](https://nora.nerc.ac.uk/id/eprint/527852/); [Asaaga et al., 2023](https://archived.atree.org/node/3725); [PLOS Global Public Health, 2022](https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0000075)). An informal market for laboratory animals would create new livelihoods around capturing and moving wildlife. It would draw on the same forest-edge communities who already carry the burden of zoonoses, and expose them further.
+Our research on KFD, co-produced with affected communities, district health officials and forest departments in the Western Ghats, shows that exposure follows livelihoods, land use and access to care ([Purse et al., 2020](https://nora.nerc.ac.uk/id/eprint/527852/); [Asaaga et al., 2023](https://pubmed.ncbi.nlm.nih.gov/36962744/); [PLOS Global Public Health, 2022](https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0000075)). An informal market for laboratory animals would create new livelihoods around capturing and moving wildlife. It would draw on the same forest-edge communities who already carry the burden of zoonoses, and expose them further.
 
 ### 2.4 The draft works against India's preparedness investment
 
-The National One Health Mission was approved in 2022 and is anchored at the National Institute of One Health, Nagpur ([Office of the PSA](https://www.psa.gov.in/innerPage/psa-initiatives-covid/one-health/4053/4053)). Under it, a national network of BSL-3 laboratories has been created and surveillance of wildlife, migratory birds and slaughterhouses is under way. ICMR-NIV's director has said the urgency came from COVID-19, when only NIV had BSL-4 capacity ([Medical Dialogues](https://health.medicaldialogues.in/health-topics/zoonotic-disease-surveillance-expanded-in-india-under-national-one-health-mission-150340)). On one hand, building high-containment capacity for surveillance here while allowing animals of unknown pathogen status into ordinary laboratories approved in-house may be ill-adviced. 
+The National One Health Mission was approved in 2022 and is anchored at the National Institute of One Health, Nagpur ([Office of the PSA](https://www.psa.gov.in/innerPage/psa-initiatives-covid/one-health/4053/4053)). Under it, a national network of BSL-3 laboratories has been created and surveillance of wildlife, migratory birds and slaughterhouses is under way. ICMR-NIV's director has said the urgency came from COVID-19, when only NIV had BSL-4 capacity. On one hand, building high-containment capacity for surveillance here while allowing animals of unknown pathogen status into ordinary laboratories approved in-house may be ill-adviced. 
 
 ## 3. Implications for medical colleges and medical education
 
@@ -157,21 +157,6 @@ Individual researchers may sign in their personal capacity, with affiliation for
 
 Contact for this submission: **\[name, email, phone\]**
 
-## Annex A: Verification against the official draft
-
-
-| Potential implications we checked                                            | Status    | Rule                                | What the text says                                                                                                                                                                                                       |
-| ---------------------------------------------------------------------------- | --------- | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Animals from open markets, traders, unregistered breeders; any species (PFA) | Partly    | 21(1), 21(2), 8(3)                  | Registered sources by default. Open market allowed for "livestock and farm animals (above level of Lagomorpha), fishes and birds" on IAEC approval plus quarantine. Not any species, but the parenthetical is ambiguous. |
-| IAECs approve mild and moderate protocols in all species                     | Confirmed | 11(3)                               | "including such experiments on all animals"; "shall not be referred to the Committee".                                                                                                                                   |
-| CCSEA approval only for severe or non-recovery above rodents and lagomorphs  | Confirmed | 11(2)                               | Severe protocols in rodents stay with the IAEC.                                                                                                                                                                          |
-| Labs approve themselves; CCSEA cut out (PFA)                                 | Partly    | 16(2), 17(2)                        | Four of nine IAEC members are CCSEA nominees; quorum needs two of them.                                                                                                                                                  |
-| Open or mobile facilities permitted (PFA)                                    | Confirmed | 2(i)                                | Establishment includes "a place that is not wholly enclosed or covered and mobile facilities".                                                                                                                           |
-| No biosafety requirement                                                     | Partly    | Sch. III item 14; 19(2); Annexure I | IBC approval for potential human pathogens; negative pressure for RG III/IV. Nothing on infections animals bring in.                                                                                                     |
-| Wild animals usable                                                          | Partly    | 5(2)                                | Barred unless an undefined "Competent authority" exempts.                                                                                                                                                                |
-| Stray and community animals usable                                           | Partly    | 5(3)                                | Barred, with exemption for "serious threats ... to human or animal health".                                                                                                                                              |
-| No link to One Health Mission, MoHFW, IDSP                                   | Confirmed | Whole text                          | No reference found.                                                                                                                                                                                                      |
-| 30-day comment period                                                        | Confirmed | Preamble                            | Objections to cpcsea-mef@gov.in "within a period of thirty days".                                                                                                                                                        |
 
 **References**
 
@@ -180,39 +165,31 @@ Contact for this submission: **\[name, email, phone\]**
 **On the draft Rules**
 
 1. People For Animals. [Something very serious has happened](https://peopleforanimals.substack.com/p/something-very-serious-has-happened). 15 Oct 2026.
-2. Sai Gopal M. [From rats to monkeys, strict new rules for lab animal testing](https://telanganatoday.com/from-rats-to-monkeys-strict-new-rules-for-lab-animal-testing). Telangana Today, 14 Oct 2026.
-3. NewsBytes. [India drafts rules expanding IAEC approvals and defining pain levels](https://www.newsbytesapp.com/news/india/india-drafts-rules-expanding-iaec-approvals-and-defining-pain-levels/tldr). 13 Oct 2026.
-4. UrbanAcres. [Animal testing rules shift India's lab oversight to pain levels](https://urbanacres.in/animal-testing-rules-shift-indias-lab-oversight-to-pain-levels/). Oct 2026.
-5. Hindustan Times. [Animal experiment testing explained](https://www.hindustantimes.com/ht-explainers/animal-experiment-testing-explained-draft-rules-animals-control-and-supervision-of-experiment-breeding-and-trading-of-laboratory-animals-rules-101791779122346.html). Oct 2026. (Not accessed.)
+2. Hindustan Times. [Animal experiment testing explained](https://www.hindustantimes.com/ht-explainers/animal-experiment-testing-explained-draft-rules-animals-control-and-supervision-of-experiment-breeding-and-trading-of-laboratory-animals-rules-101791779122346.html). Oct 2026. (Not accessed.)
 
 **Existing regulation**
 
 6. Indian Institute of Science. [SOP on CPCSEA guidelines](https://org.iisc.ac.in/wp-content/uploads/2020/11/SOP_CPCSEA_inner_page.pdf) (Rule 10, procurement).
 7. ICMR. [FAQs on Institutional Animal Ethics Committees](https://www.icmr.gov.in/icmrobject/uploads/Guidelines/1744029514_final_faq_iaecapproval1_1.pdf).
-8. DAHD. [Lok Sabha unstarred question 4524](https://dahd.gov.in/sites/default/files/2024-10/LS4524.pdf).
-9. CCSEA. [Acts, Rules and Guidelines](https://ccsea.gov.in/Content/54_1_ACTS,RULESANDGUIDELINES.aspx).
+8. CCSEA. [Acts, Rules and Guidelines](https://ccsea.gov.in/Content/54_1_ACTS,RULESANDGUIDELINES.aspx).
 
 **Kyasanur Forest Disease and laboratory-acquired infection**
 
-10. Public Health Agency of Canada. Pathogen Safety Data Sheet: Kyasanur Forest disease virus ([copy via EHS](https://ehs.com/?p=32214)). **\[Cite PHAC original\]**
-11. Murhekar MV, et al. [On the transmission pattern of Kyasanur Forest disease in India](https://idpjournal.biomedcentral.com/track/pdf/10.1186/s40249-015-0066-9). Infect Dis Poverty 2015;4:37.
-12. Mourya DT, Yadav PD, et al. [Spread of Kyasanur Forest disease, Bandipur Tiger Reserve, India, 2012–2013](https://wwwnc.cdc.gov/eid/article/19/9/12-1884_article.htm). Emerg Infect Dis 2013;19(9).
-13. Kasabi GS, Murhekar MV, et al. [Kyasanur Forest disease, India, 2011–2012](https://wwwnc.cdc.gov/eid/article/19/2/12-0544-t1). Emerg Infect Dis 2013;19(2).
-14. (IPH) Purse BV, ... Srinivas PN, Schafer SM, et al. [Predicting disease risk areas through co-production of spatial models: Kyasanur Forest Disease](https://nora.nerc.ac.uk/id/eprint/527852/). 2020. **\[Add journal: PLoS NTD\]**
-15. (IPH) Asaaga FA, Purse BV, Rahman M, Srinivas PN, Kalegowda SD, Seshadri T, Young JC, Oommen MA. [The role of social vulnerability in improving interventions for neglected zoonotic diseases: KFD](https://archived.atree.org/node/3725). 2023. **\[Add journal\]**
-16. (IPH) [Co-production of knowledge as part of a OneHealth approach to better control zoonotic diseases](https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0000075). PLOS Glob Public Health 2022;2(3):e0000075. **\[Add full author list\]**
-17. (IPH) Purse B, Burthe S, Narayanswamy D, Vanak A, Srinivas P, et al. [A One Health ecosystem approach for understanding and mitigating spill-over of tick-borne diseases in India's degraded forests](https://hal.inrae.fr/hal-04188168). One Health Cases 2023.
-18. Burthe SJ, et al. [Reviewing the ecological evidence base for management of emerging tropical zoonoses: KFD as a case study](https://krishi.icar.gov.in/jspui/handle/123456789/71563?mode=full). 2021. **\[Check IPH authorship\]**
+10. Murhekar MV, et al. [On the transmission pattern of Kyasanur Forest disease in India](https://idpjournal.biomedcentral.com/track/pdf/10.1186/s40249-015-0066-9). Infect Dis Poverty 2015;4:37.
+11. Mourya DT, Yadav PD, et al. [Spread of Kyasanur Forest disease, Bandipur Tiger Reserve, India, 2012–2013](https://wwwnc.cdc.gov/eid/article/19/9/12-1884_article.htm). Emerg Infect Dis 2013;19(9).
+12. Kasabi GS, Murhekar MV, et al. [Kyasanur Forest disease, India, 2011–2012](https://wwwnc.cdc.gov/eid/article/19/2/12-0544-t1). Emerg Infect Dis 2013;19(2).
+13. Purse BV, ... Srinivas PN, Schafer SM, et al. [Predicting disease risk areas through co-production of spatial models: Kyasanur Forest Disease](https://nora.nerc.ac.uk/id/eprint/527852/). 2020 from PLOS NTD
+14. Asaaga FA, Purse BV, Rahman M, Srinivas PN, Kalegowda SD, Seshadri T, Young JC, Oommen MA. [The role of social vulnerability in improving interventions for neglected zoonotic diseases: KFD](https://pubmed.ncbi.nlm.nih.gov/36962744/). 2023 PLoS GPH 
+15. [Co-production of knowledge as part of a OneHealth approach to better control zoonotic diseases](https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0000075). PLOS Glob Public Health 2022;2(3):e0000075. 
+16. Purse B, Burthe S, Narayanswamy D, Vanak A, Srinivas P, et al. [A One Health ecosystem approach for understanding and mitigating spill-over of tick-borne diseases in India's degraded forests](https://hal.inrae.fr/hal-04188168). One Health Cases 2023.
+17. Burthe SJ, et al. [Reviewing the ecological evidence base for management of emerging tropical zoonoses: KFD as a case study](https://pubmed.ncbi.nlm.nih.gov/33793560/). 2021 from PLoS NTD
 
 **Nipah, dogs and One Health**
 
-19. Home C, Bhatnagar YV (NCF), Vanak AT. [Canine conundrum: domestic dogs as an invasive species and their impacts on wildlife in India](https://archived.atree.org/node/1952). Anim Conserv 2018. doi:10.1111/acv.12389.
-20. Vision IAS. [National One Health Mission](https://visionias.in/current-affairs/monthly-magazine/2025-12-23/science-and-technology/national-one-health-mission-nohm). Dec 2025. **\[Replace with DAHD or PIB source\]**
-21. [The May 2018 Nipah virus outbreak in Kerala, India, linked to Pteropus bats](https://pmc.ncbi.nlm.nih.gov/articles/PMC6231092). PMC6231092. **\[Add authors and journal\]**
-22. Balasubramanian R, et al., Yadav PD. [Surveillance of Nipah virus in Pteropus medius of Kerala state, India, 2023](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2024.1342170/full). Front Microbiol 2024.
-23. Mohandas S, et al., Yadav PD. [Nipah virus survey in Pteropus medius of eastern and northeastern India, 2022–2023](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2024.1493428/epub). Front Microbiol 2024.
-24. Office of the Principal Scientific Adviser. [National One Health Mission](https://www.psa.gov.in/innerPage/psa-initiatives-covid/one-health/4053/4053).
-25. Medical Dialogues. [Zoonotic disease surveillance expanded under National One Health Mission](https://health.medicaldialogues.in/health-topics/zoonotic-disease-surveillance-expanded-in-india-under-national-one-health-mission-150340).
-26. [Pashujanya Yudh Abhyas, third NOHM mock drill](https://c4scourses.in/agriculture/pashujanya-yudh-abhyas-pya/). July 2026. **\[Replace with PIB release\]**
+19. Home C, Bhatnagar YV (NCF), Vanak AT. [Canine conundrum: domestic dogs as an invasive species and their impacts on wildlife in India](https://zslpublications.onlinelibrary.wiley.com/doi/abs/10.1111/acv.12389). Anim Conserv 2018. 
+20. Balasubramanian R, et al., Yadav PD. [Surveillance of Nipah virus in Pteropus medius of Kerala state, India, 2023](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2024.1342170/full). Front Microbiol 2024.
+21. Mohandas S, et al., Yadav PD. [Nipah virus survey in Pteropus medius of eastern and northeastern India, 2022–2023](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2024.1493428/). Front Microbiol 2024.
+22. Office of the Principal Scientific Adviser. [National One Health Mission](https://www.psa.gov.in/innerPage/psa-initiatives-covid/one-health/4053/4053).
 
-Last updated: 2026-11-26 12:57
+
+Last updated: 2026-12-01 09:29
