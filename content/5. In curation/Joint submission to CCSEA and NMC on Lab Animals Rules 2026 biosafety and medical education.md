@@ -1,4 +1,12 @@
 
+Based on inputs/request from ecologist friends to explore the possible public health implictions of the changes to the rules governing use of animals for research purposes. Examiend it mainly from biosafety angle and from knowing the kind of "rigor" that exists in medical colleges and such institutions in terms of ethics & gatekeeping. 
+
+The final letter submitted can be accessed 
+<iframe src="https://archive.org/embed/iph-bengaluru-comments-Draft-rules-prevention-cruetly-animals-biosafety" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
+
+--
+**(Pre-letter phase text archvied here)**
+
 Working draft for a submission on the Draft Prevention of Cruelty to Animals (Control and Supervision of Experiment, Breeding and Trading of Laboratory Animals) Rules, 2026, [notified as G.S.R. 864(E) on 30 September 2026 and published in the Gazette of India on 6 October 2026.](https://nmc.org.in/whats-new/download/1887)
 
 The general public window closed on 5 November 2026. On 16 November 2026 the National Medical Commission issued a public notice asking all medical colleges and institutions under its purview to examine the draft Rules and send comments, suggestions and objections directly to the Member Secretary, CCSEA, within 30 days, with a copy to Prof. (Dr.) Mahendra Kumar Pant, Sr. Advisor, NMC. That closes on or about **16 December 2026**.
@@ -33,6 +41,7 @@ We ask for the following:
 4. joint review with MoHFW, ICMR, MoEFCC and the National Institute of One Health.
 
 ## The letter
+
 
 To
 The Member Secretary

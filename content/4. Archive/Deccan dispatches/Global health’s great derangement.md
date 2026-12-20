@@ -44,4 +44,5 @@ If the series of disasters over the last decade and their increasing frequency t
 
 We need to adapt the _form_ in which research and development grants support locally held and owned platforms, institutions and movements that are embedded within communities, or governments or in places which convene local actors rather than in large and far-away institutions even if it is more efficient to deliver such initiatives through these large institutions and _experts_. Ultimately, the reimagined response to climate must happen locally – not through experts and arguably not via a national or global dashboard. And our financing systems need to re-think themselves to accommodate these realities. Ghosh’s point was not that writers were not trying but that the _form_ itself had failed. Within public health, we too need a better form of conceptualising locally owned transformative change.
 
+
 Last updated: 2026-09-09 07:59
